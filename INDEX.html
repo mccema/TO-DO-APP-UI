@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TaskFlow - To-Do App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="sidebar-header">
+          <div class="logo">
+            <div class="logo-icon">✓</div>
+            <div class="logo-text">TaskFlow</div>
+          </div>
+        </div>
+
+        <nav class="sidebar-nav">
+          <div class="nav-group">
+            <div class="nav-label">MENU</div>
+            <ul class="nav-list">
+              <li>
+                <a href="#" class="nav-link active">
+                  <div class="nav-icon">📋</div>
+                  <div class="nav-text">All Tasks</div>
+                </a>
+              </li>
+              <li>
+                <a href="#" class="nav-link">
+                  <div class="nav-icon">⭐</div>
+                  <div class="nav-text">Important</div>
+                </a>
+              </li>
+              <li>
+                <a href="#" class="nav-link">
+                  <div class="nav-icon">📅</div>
+                  <div class="nav-text">Today</div>
+                </a>
+              </li>
+              <li>
+                <a href="#" class="nav-link">
+                  <div class="nav-icon">📆</div>
+                  <div class="nav-text">Upcoming</div>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="nav-group">
+            <div class="nav-label">PROJECTS</div>
+            <ul class="nav-list">
+              <li>
+                <a href="#" class="nav-link">
+                  <div class="nav-dot work"></div>
+                  <div class="nav-text">Work</div>
+                </a>
+              </li>
+              <li>
+                <a href="#" class="nav-link">
+                  <div class="nav-dot personal"></div>
+                  <div class="nav-text">Personal</div>
+                </a>
+              </li>
+              <li>
+                <a href="#" class="nav-link">
+                  <div class="nav-dot shopping"></div>
+                  <div class="nav-text">Shopping</div>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </nav>
+
+        <div class="sidebar-footer">
+          <div class="user-profile">
+            <div class="user-avatar">JD</div>
+            <div class="user-info">
+              <div class="user-name">John Doe</div>
+              <div class="user-status">Pro Plan</div>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="main-content">
+        <!-- Header -->
+        <header class="header">
+          <div class="header-content">
+            <div class="header-title">
+              <h1>All Tasks</h1>
+              <p class="header-subtitle">Manage your daily tasks and goals</p>
+            </div>
+            <div class="header-actions">
+              <button class="btn-icon" title="Search">🔍</button>
+              <button class="btn-icon" title="Filter">⚙️</button>
+              <button class="btn-primary">+ Add Task</button>
+            </div>
+          </div>
+        </header>
+
+        <!-- Content Area -->
+        <div class="content-wrapper">
+          <!-- Stats Cards -->
+          <section class="stats-section">
+            <div class="stat-card">
+              <div class="stat-label">Total Tasks</div>
+              <div class="stat-value">24</div>
+              <div class="stat-meta">3 overdue</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-label">Completed</div>
+              <div class="stat-value">18</div>
+              <div class="stat-meta">75% complete</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-label">In Progress</div>
+              <div class="stat-value">6</div>
+              <div class="stat-meta">25% of total</div>
+            </div>
+          </section>
+
+          <!-- Filter Tabs -->
+          <div class="filter-tabs">
+            <button class="tab-btn active">All</button>
+            <button class="tab-btn">Pending</button>
+            <button class="tab-btn">Completed</button>
+            <button class="tab-btn">Archived</button>
+          </div>
+
+          <!-- Tasks List -->
+          <section class="tasks-section">
+            <div class="tasks-container">
+              <!-- Task Item 1 -->
+              <div class="task-item priority-high">
+                <div class="task-checkbox"></div>
+                <div class="task-content">
+                  <div class="task-title">Design new landing page</div>
+                  <div class="task-meta">
+                    <div class="badge project-work">Work</div>
+                    <div class="task-time">Today at 3:00 PM</div>
+                  </div>
+                </div>
+                <div class="task-actions">
+                  <div class="priority-indicator high"></div>
+                  <button class="btn-icon-small">★</button>
+                </div>
+              </div>
+
+              <!-- Task Item 2 -->
+              <div class="task-item priority-medium">
+                <div class="task-checkbox"></div>
+                <div class="task-content">
+                  <div class="task-title">Review team feedback</div>
+                  <div class="task-meta">
+                    <div class="badge project-work">Work</div>
+                    <div class="task-time">Tomorrow 10:00 AM</div>
+                  </div>
+                </div>
+                <div class="task-actions">
+                  <div class="priority-indicator medium"></div>
+                  <button class="btn-icon-small">☆</button>
+                </div>
+              </div>
+
+              <!-- Task Item 3 -->
+              <div class="task-item completed">
+                <div class="task-checkbox checked"></div>
+                <div class="task-content">
+                  <div class="task-title">Grocery shopping</div>
+                  <div class="task-meta">
+                    <div class="badge project-shopping">Shopping</div>
+                    <div class="task-time">Yesterday</div>
+                  </div>
+                </div>
+                <div class="task-actions">
+                  <div class="priority-indicator low"></div>
+                  <button class="btn-icon-small">☆</button>
+                </div>
+              </div>
+
+              <!-- Task Item 4 -->
+              <div class="task-item priority-low">
+                <div class="task-checkbox"></div>
+                <div class="task-content">
+                  <div class="task-title">Read design articles</div>
+                  <div class="task-meta">
+                    <div class="badge project-personal">Personal</div>
+                    <div class="task-time">Next week</div>
+                  </div>
+                </div>
+                <div class="task-actions">
+                  <div class="priority-indicator low"></div>
+                  <button class="btn-icon-small">☆</button>
+                </div>
+              </div>
+
+              <!-- Task Item 5 -->
+              <div class="task-item priority-high">
+                <div class="task-checkbox"></div>
+                <div class="task-content">
+                  <div class="task-title">Fix critical bug in API</div>
+                  <div class="task-meta">
+                    <div class="badge project-work">Work</div>
+                    <div class="task-time">Today at 5:00 PM</div>
+                  </div>
+                </div>
+                <div class="task-actions">
+                  <div class="priority-indicator high"></div>
+                  <button class="btn-icon-small">★</button>
+                </div>
+              </div>
+
+              <!-- Task Item 6 -->
+              <div class="task-item priority-medium">
+                <div class="task-checkbox"></div>
+                <div class="task-content">
+                  <div class="task-title">Prepare presentation slides</div>
+                  <div class="task-meta">
+                    <div class="badge project-work">Work</div>
+                    <div class="task-time">Friday 2:00 PM</div>
+                  </div>
+                </div>
+                <div class="task-actions">
+                  <div class="priority-indicator medium"></div>
+                  <button class="btn-icon-small">☆</button>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
